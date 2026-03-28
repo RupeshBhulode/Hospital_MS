@@ -1,0 +1,59 @@
+package hos.demo.dto;
+
+public class HospitalRequest {
+    private String name;
+    private String address;
+    private String city;
+    private String state;
+    private String landline_no;
+
+    public HospitalRequest(){}
+
+    public HospitalRequest(String name, String address, String city, String state, String landline_no){
+        this.name=name;
+        this.address=address;
+        this.city=city;
+        this.state=state;
+        this.landline_no=landline_no;
+    }
+    
+    public String getCity(){ 
+        return city;
+    }
+    public void setCity(String city){
+        this.city=city;
+    }
+
+    public String getState(){ 
+        return state;
+    }
+    public void setState(String state){
+        this.state=state;
+    }
+
+    public String getLandline_no(){ 
+        return landline_no;
+    }
+    public void setLandline_no(String landline_no){
+        this.landline_no=landline_no;
+    }
+
+    public String getName(){ 
+        return name;
+    }
+
+    public String getAddress(){ 
+        return address;
+    }
+
+
+    public void setName(String name){
+        this.name=name;
+    }
+     
+    public void setAddress(String address){
+        this.address=address;
+    }
+    
+
+}

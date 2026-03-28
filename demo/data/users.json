@@ -1,0 +1,301 @@
+[ {
+  "id" : 1,
+  "role" : "ADMIN",
+  "name" : "Admin User",
+  "email" : "admin@123",
+  "password" : "admin123",
+  "head_id" : 0,
+  "hospital_id" : 0,
+  "doctor_id" : 0,
+  "patient_id" : 0
+}, {
+  "id" : 2,
+  "role" : "HEAD_DOCTOR",
+  "name" : "head1_one",
+  "email" : "bhulo@gmail",
+  "password" : "1234",
+  "head_id" : 1,
+  "hospital_id" : 1,
+  "doctor_id" : 0,
+  "patient_id" : 0
+}, {
+  "id" : 3,
+  "role" : "DOCTOR",
+  "name" : "Dr1",
+  "email" : "Dr1@gmail.com",
+  "password" : "1234",
+  "head_id" : 1,
+  "hospital_id" : 1,
+  "doctor_id" : 1,
+  "patient_id" : 0
+}, {
+  "id" : 4,
+  "role" : "DOCTOR",
+  "name" : "Dr22",
+  "email" : "Dr22@gmail.com",
+  "password" : "1234",
+  "head_id" : 1,
+  "hospital_id" : 1,
+  "doctor_id" : 2,
+  "patient_id" : 0
+}, {
+  "id" : 5,
+  "role" : "PATIENT",
+  "name" : "P1",
+  "email" : "p1@gmail.com",
+  "password" : "p1123",
+  "head_id" : 0,
+  "hospital_id" : 0,
+  "doctor_id" : 0,
+  "patient_id" : 1
+}, {
+  "id" : 6,
+  "role" : "PATIENT",
+  "name" : "P2",
+  "email" : "p2@gmail.com",
+  "password" : "p2123",
+  "head_id" : 0,
+  "hospital_id" : 0,
+  "doctor_id" : 0,
+  "patient_id" : 2
+}, {
+  "id" : 7,
+  "role" : "DOCTOR",
+  "name" : "Dr2",
+  "email" : "Dr2@gmail.com",
+  "password" : "1234",
+  "head_id" : 1,
+  "hospital_id" : 1,
+  "doctor_id" : 3,
+  "patient_id" : 0
+}, {
+  "id" : 8,
+  "role" : "PATIENT",
+  "name" : "p5",
+  "email" : "p5@gmail.com",
+  "password" : "p5123",
+  "head_id" : 0,
+  "hospital_id" : 0,
+  "doctor_id" : 0,
+  "patient_id" : 3
+}, {
+  "id" : 9,
+  "role" : "PATIENT",
+  "name" : "Pz",
+  "email" : "pz@gmail.com",
+  "password" : "Pz123",
+  "head_id" : 0,
+  "hospital_id" : 0,
+  "doctor_id" : 0,
+  "patient_id" : 4
+}, {
+  "id" : 10,
+  "role" : "HEAD_DOCTOR",
+  "name" : "Head2",
+  "email" : "Head2@gmail.com",
+  "password" : "1234",
+  "head_id" : 2,
+  "hospital_id" : 2,
+  "doctor_id" : 0,
+  "patient_id" : 0
+}, {
+  "id" : 11,
+  "role" : "DOCTOR",
+  "name" : "Dr4",
+  "email" : "Dr4@gmail.com",
+  "password" : "1234",
+  "head_id" : 1,
+  "hospital_id" : 1,
+  "doctor_id" : 4,
+  "patient_id" : 0
+}, {
+  "id" : 12,
+  "role" : "DOCTOR",
+  "name" : "Dr6",
+  "email" : "Dr6@gmail.com",
+  "password" : "1234",
+  "head_id" : 1,
+  "hospital_id" : 1,
+  "doctor_id" : 5,
+  "patient_id" : 0
+}, {
+  "id" : 13,
+  "role" : "HEAD_DOCTOR",
+  "name" : "head4 ",
+  "email" : "new@gmail.com",
+  "password" : "1234",
+  "head_id" : 4,
+  "hospital_id" : 4,
+  "doctor_id" : 0,
+  "patient_id" : 0
+}, {
+  "id" : 14,
+  "role" : "HEAD_DOCTOR",
+  "name" : "Head3",
+  "email" : "head3@gmail.com",
+  "password" : "1234",
+  "head_id" : 3,
+  "hospital_id" : 3,
+  "doctor_id" : 0,
+  "patient_id" : 0
+}, {
+  "id" : 15,
+  "role" : "PATIENT",
+  "name" : "Rupesh Gajanan Bhulode",
+  "email" : "bhuloderg@rknec.edu",
+  "password" : "1234",
+  "head_id" : 0,
+  "hospital_id" : 0,
+  "doctor_id" : 0,
+  "patient_id" : 5
+}, {
+  "id" : 16,
+  "role" : "DOCTOR",
+  "name" : "Dr Ruchika",
+  "email" : "r@",
+  "password" : "1234",
+  "head_id" : 3,
+  "hospital_id" : 3,
+  "doctor_id" : 6,
+  "patient_id" : 0
+}, {
+  "id" : 17,
+  "role" : "PATIENT",
+  "name" : "Newest",
+  "email" : "newset@gmail.com",
+  "password" : "1234",
+  "head_id" : 0,
+  "hospital_id" : 0,
+  "doctor_id" : 0,
+  "patient_id" : 6
+}, {
+  "id" : 18,
+  "role" : "PATIENT",
+  "name" : "Newest",
+  "email" : "newset@gmail.com",
+  "password" : "1234",
+  "head_id" : 0,
+  "hospital_id" : 0,
+  "doctor_id" : 0,
+  "patient_id" : 1
+}, {
+  "id" : 19,
+  "role" : "PATIENT",
+  "name" : "Newest",
+  "email" : "newset@gmail.com",
+  "password" : "1234",
+  "head_id" : 0,
+  "hospital_id" : 0,
+  "doctor_id" : 0,
+  "patient_id" : 1
+}, {
+  "id" : 20,
+  "role" : "PATIENT",
+  "name" : "Newest22",
+  "email" : "newse22t@gmail.com",
+  "password" : "1234",
+  "head_id" : 0,
+  "hospital_id" : 0,
+  "doctor_id" : 0,
+  "patient_id" : 1
+}, {
+  "id" : 21,
+  "role" : "PATIENT",
+  "name" : "AA",
+  "email" : "a@",
+  "password" : "1234",
+  "head_id" : 0,
+  "hospital_id" : 0,
+  "doctor_id" : 0,
+  "patient_id" : 1
+}, {
+  "id" : 22,
+  "role" : "PATIENT",
+  "name" : "BB",
+  "email" : "b@",
+  "password" : "1234",
+  "head_id" : 0,
+  "hospital_id" : 0,
+  "doctor_id" : 0,
+  "patient_id" : 2
+}, {
+  "id" : 23,
+  "role" : "PATIENT",
+  "name" : "Gajanan",
+  "email" : "gaja@gmail.com",
+  "password" : "1234",
+  "head_id" : 0,
+  "hospital_id" : 0,
+  "doctor_id" : 0,
+  "patient_id" : 3
+}, {
+  "id" : 24,
+  "role" : "DOCTOR",
+  "name" : "aaa",
+  "email" : "aa@gmail.com",
+  "password" : "1234",
+  "head_id" : 3,
+  "hospital_id" : 3,
+  "doctor_id" : 7,
+  "patient_id" : 0
+}, {
+  "id" : 25,
+  "role" : "DOCTOR",
+  "name" : "aaa",
+  "email" : "aa@gmail.com",
+  "password" : "1234",
+  "head_id" : 3,
+  "hospital_id" : 3,
+  "doctor_id" : 8,
+  "patient_id" : 0
+}, {
+  "id" : 26,
+  "role" : "DOCTOR",
+  "name" : "Rupesh",
+  "email" : "bhuloderg@rknec.edu",
+  "password" : "1234",
+  "head_id" : 3,
+  "hospital_id" : 3,
+  "doctor_id" : 9,
+  "patient_id" : 0
+}, {
+  "id" : 27,
+  "role" : "DOCTOR",
+  "name" : "new ",
+  "email" : "new@gmail.com",
+  "password" : "1234",
+  "head_id" : 3,
+  "hospital_id" : 3,
+  "doctor_id" : 10,
+  "patient_id" : 0
+}, {
+  "id" : 28,
+  "role" : "PATIENT",
+  "name" : "Rupesh",
+  "email" : "rupesh@gmail.com",
+  "password" : "Abcd@1234",
+  "head_id" : 0,
+  "hospital_id" : 0,
+  "doctor_id" : 0,
+  "patient_id" : 4
+}, {
+  "id" : 29,
+  "role" : "PATIENT",
+  "name" : "Rupesh",
+  "email" : "rupesh@gmail.com",
+  "password" : "Abcd@1234",
+  "head_id" : 0,
+  "hospital_id" : 0,
+  "doctor_id" : 0,
+  "patient_id" : 5
+}, {
+  "id" : 30,
+  "role" : "PATIENT",
+  "name" : "chi",
+  "email" : "ch@gmail",
+  "password" : "1234",
+  "head_id" : 0,
+  "hospital_id" : 0,
+  "doctor_id" : 0,
+  "patient_id" : 6
+} ]

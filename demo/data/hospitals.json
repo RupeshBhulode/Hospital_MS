@@ -1,0 +1,36 @@
+[ {
+  "id" : 1,
+  "name" : "hospital 1",
+  "address" : "kate patil",
+  "city" : null,
+  "state" : null,
+  "landline_no" : null
+}, {
+  "id" : 2,
+  "name" : "H2",
+  "address" : "hhhh2",
+  "city" : null,
+  "state" : null,
+  "landline_no" : null
+}, {
+  "id" : 3,
+  "name" : "hospital 3",
+  "address" : "govind yashoda chowk",
+  "city" : null,
+  "state" : null,
+  "landline_no" : null
+}, {
+  "id" : 4,
+  "name" : "hospital 4",
+  "address" : "Gurav",
+  "city" : null,
+  "state" : null,
+  "landline_no" : null
+}, {
+  "id" : 5,
+  "name" : "Gotmare",
+  "address" : "new mandir",
+  "city" : "Achalpur",
+  "state" : "Achalpur",
+  "landline_no" : "741852963"
+} ]

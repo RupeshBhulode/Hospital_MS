@@ -1,0 +1,55 @@
+[ {
+  "appointment_id" : 1,
+  "patient_id" : 2,
+  "doctor_id" : 3,
+  "hospital_id" : 1,
+  "appointment_date" : [ 2026, 1, 25 ],
+  "appointment_time" : [ 10, 30 ],
+  "status" : "CANCELLED",
+  "created_at" : [ 2026, 1, 19, 20, 48, 33, 805149900 ]
+}, {
+  "appointment_id" : 2,
+  "patient_id" : 1,
+  "doctor_id" : 1,
+  "hospital_id" : 1,
+  "appointment_date" : [ 2025, 1, 22 ],
+  "appointment_time" : [ 17, 0 ],
+  "status" : "CANCELLED",
+  "created_at" : [ 2026, 1, 22, 16, 23, 16, 430402400 ]
+}, {
+  "appointment_id" : 3,
+  "patient_id" : 5,
+  "doctor_id" : 6,
+  "hospital_id" : 3,
+  "appointment_date" : [ 2026, 1, 31 ],
+  "appointment_time" : [ 12, 0 ],
+  "status" : "CANCELLED",
+  "created_at" : [ 2026, 1, 31, 14, 27, 49, 767432500 ]
+}, {
+  "appointment_id" : 4,
+  "patient_id" : 5,
+  "doctor_id" : 6,
+  "hospital_id" : 3,
+  "appointment_date" : [ 2026, 2, 3 ],
+  "appointment_time" : [ 16, 16 ],
+  "status" : "PENDING",
+  "created_at" : [ 2026, 2, 3, 16, 14, 33, 814871200 ]
+}, {
+  "appointment_id" : 5,
+  "patient_id" : 5,
+  "doctor_id" : 6,
+  "hospital_id" : 3,
+  "appointment_date" : [ 2026, 2, 4 ],
+  "appointment_time" : [ 21, 5 ],
+  "status" : "PENDING",
+  "created_at" : [ 2026, 2, 4, 20, 5, 52, 298254900 ]
+}, {
+  "appointment_id" : 6,
+  "patient_id" : 4,
+  "doctor_id" : 6,
+  "hospital_id" : 3,
+  "appointment_date" : [ 2026, 2, 20 ],
+  "appointment_time" : [ 0, 4 ],
+  "status" : "PENDING",
+  "created_at" : [ 2026, 2, 19, 0, 1, 13, 812052400 ]
+} ]

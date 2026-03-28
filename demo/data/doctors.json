@@ -1,0 +1,31 @@
+[ {
+  "doctor_id" : 7,
+  "hospital_id" : 0,
+  "name" : "aaa",
+  "email" : "aa@gmail.com",
+  "phone" : "08805093797",
+  "specilization" : "Cardio",
+  "year_experience" : 34,
+  "education" : "BTech",
+  "fees" : 23
+}, {
+  "doctor_id" : 9,
+  "hospital_id" : 3,
+  "name" : "Rupesh",
+  "email" : "bhuloderg@rknec.edu",
+  "phone" : "08805093797",
+  "specilization" : "Cardio",
+  "year_experience" : 34,
+  "education" : "BTech",
+  "fees" : 23
+}, {
+  "doctor_id" : 10,
+  "hospital_id" : 3,
+  "name" : "new ",
+  "email" : "new@gmail.com",
+  "phone" : "79651364853",
+  "specilization" : "Medi",
+  "year_experience" : 34,
+  "education" : "RCOME",
+  "fees" : 34
+} ]
